@@ -33,5 +33,9 @@ submitter: Oliver Levy
 
 Quantum Awesomeness fulfills one of the goals of our project: a game that benchmarks progress in quantum computing in a fun, accessible way.  Each successive level in this puzzle game uses deeper and deeper random circuits, which capture the noise of the computer. By seeing how well the game works at each level, the average user can compare different quantum computers. 
 
- 
+ ### Github | Background, Methods
+[Awesome Quantum Computing](https://github.com/desireevl/awesome-quantum-computing/blob/master/README.md)
+submitter: Oliver Levy
+
+Like the MIT article, this GitHub repo contains many resources for quantum computing. It would be a good place to start looking for different ways of completing this project.
 
