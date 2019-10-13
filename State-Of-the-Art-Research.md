@@ -1,14 +1,22 @@
 # State Of The Art Research
 ## Your Problem Topic
 
-### Medium | background 
+## Template
+###Source Name | [market,competitive,method,background]
+[Name of article](Link to articles)
+submitter:
+
+*image if it relates*
+how it applies
+
+### Medium | Background 
 [The History of Games for Quantum Computers](https://medium.com/@decodoku/the-history-of-games-for-quantum-computers-a1de98859b5a)
 submitter: Oliver Levy
 
 *image if applicable*
 how it relates: tbd
 
-### IBM | [competitive]  
+### IBM | Competitive 
 [Hello Quantum: The Making of a Seriously Fun Quantum Game](https://www.ibm.com/blogs/research/2018/07/hello-quantum/)
 submitter: Oliver Levy
 
