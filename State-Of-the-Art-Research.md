@@ -2,7 +2,7 @@
 ## Your Problem Topic
 
 ## Template
-###Source Name | [market,competitive,method,background]
+### Source Name | [market,competitive,method,background]
 [Name of article](Link to articles)
 submitter:
 
