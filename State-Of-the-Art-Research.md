@@ -9,6 +9,13 @@ submitter:
 *image if it relates*
 how it applies
 
+### Source Name | [Method and Background]
+[What Will Quantum Computer Games Be Like?](https://gizmodo.com/what-will-quantum-computer-games-be-like-1827405067)
+submitter: Trevor Glasgow
+
+This article is about the small amount of quantum games that have been invented. It goes into detail about how Dr. James Wooten at IBM used a 16 bit quantum computer to create technology text based games. This was really interesting to learn because it seems that with the amount of bits that we have access to that we will have to do a 2D game. The article also discusses some of the potential for quantum gaming once the quantum computers are established. Wooten then encourages people to go out an try quantum games to explore their full possibilities.
+
+
 ### Medium | Competitive 
 [The History of Games for Quantum Computers](https://medium.com/@decodoku/the-history-of-games-for-quantum-computers-a1de98859b5a)
 submitter: Oliver Levy
