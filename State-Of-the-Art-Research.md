@@ -15,6 +15,12 @@ submitter: Trevor Glasgow
 
 This article is about the small amount of quantum games that have been invented. It goes into detail about how Dr. James Wooten at IBM used a 16 bit quantum computer to create technology text based games. This was really interesting to learn because it seems that with the amount of bits that we have access to that we will have to do a 2D game. The article also discusses some of the potential for quantum gaming once the quantum computers are established. Wooten then encourages people to go out an try quantum games to explore their full possibilities.
 
+### PC Games | [Market]
+[Quantum computing: the key players leading us into the quantum age](https://www.pcgamesn.com/quantum-computing-researchers-development-where-are-we-now)
+submitter: Trevor Glasgow
+
+This article released a few weeks ago starts off with a brief introduction to what quantum computing exactly is and its potential for gaming. However, they state that quantum gaming is still in its embryonic stages. They then discuss what each of the major players in quantum computing are doing and how they are developing the latest and greatest in quantum computing. 
+
 
 ### Medium | Competitive 
 [The History of Games for Quantum Computers](https://medium.com/@decodoku/the-history-of-games-for-quantum-computers-a1de98859b5a)
