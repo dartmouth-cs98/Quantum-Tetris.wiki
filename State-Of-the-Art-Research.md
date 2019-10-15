@@ -64,6 +64,8 @@ submitter: Henry Hilton
 
 Really good layman's description of how quantum computing works. Goes into the current state of the field and potential applications.
 
+### Rigetti Computing | Market, Competitive, Method
+[Rigetti Homepage](https://www.rigetti.com)
+submitter: Henry Hilton
 
-
-
+A midsize startup in the quantum space. Their mission is to bring quantum to everyone via innovative computing design, a cloud simulation platform, and a new quantum coding language. Partly competition and market at a high level, but also a possibility to use their platform for our testing/development.
