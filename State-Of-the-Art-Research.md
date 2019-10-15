@@ -52,3 +52,18 @@ submitter: Oliver Levy
 
 Like the MIT article, this GitHub repo contains many resources for quantum computing. It would be a good place to start looking for different ways of completing this project.
 
+### Cornell PyQuil Tutorial | Method
+[Introduction to Coding Quantum Algorithms: A Tutorial Series](https://arxiv.org/abs/1903.05195)
+submitter: Henry Hilton
+
+PyQuil is currently the most abstracted coding language for quantum algorithms. It is modeled after python. Would be good to look into, even if it only works on a quantum simulator and may not be able to compile on the IBM platform.
+
+### WIRED.com | Background 
+[The WIRED Guide to Quantum Computing](https://www.wired.com/story/wired-guide-to-quantum-computing/)
+submitter: Henry Hilton
+
+Really good layman's description of how quantum computing works. Goes into the current state of the field and potential applications.
+
+
+
+
