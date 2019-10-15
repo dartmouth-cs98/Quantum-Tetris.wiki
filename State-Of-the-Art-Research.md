@@ -64,6 +64,12 @@ submitter: Henry Hilton
 
 Really good layman's description of how quantum computing works. Goes into the current state of the field and potential applications.
 
+### WIRED.com | Background
+[IBM's quantum computer is trying its hand at video game design](https://www.wired.co.uk/article/quantum-game-jam-finland-helsinki)
+submitter: Henry Hilton
+
+Goes into the profile of Wootton, an IBM quantum engineer and really the only person in the world actually working on games for quantum computers.
+
 ### Rigetti Computing | Market, Competitive, Method
 [Rigetti Homepage](https://www.rigetti.com)
 submitter: Henry Hilton
