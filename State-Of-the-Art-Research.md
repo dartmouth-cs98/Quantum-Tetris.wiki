@@ -69,3 +69,10 @@ Really good layman's description of how quantum computing works. Goes into the c
 submitter: Henry Hilton
 
 A midsize startup in the quantum space. Their mission is to bring quantum to everyone via innovative computing design, a cloud simulation platform, and a new quantum coding language. Partly competition and market at a high level, but also a possibility to use their platform for our testing/development.
+
+### GameSpot Youtube | Market
+[Is Quantum Computing the Future of Gaming? - Reality Check](https://www.youtube.com/watch?v=mXPRF0LouFk)
+
+Opinion piece on how quantum computing might change the gaming space. Important for market research.
+
+
