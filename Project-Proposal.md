@@ -1,4 +1,4 @@
-# ProjectName Proposal
+# QTetris Proposal
 ### Team Members | CS98 19F
 
 Link to team photo here: https://drive.google.com/open?id=11yIZ1aIlyfEtmE3S3kAtuCpFfR3IhGG8)
