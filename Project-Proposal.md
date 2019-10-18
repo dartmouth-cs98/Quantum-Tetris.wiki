@@ -1,7 +1,7 @@
 # ProjectName Proposal
 ### Team Members | CS98 19F
 
-![Team photo here](https://imgur.com/a/rFc2sA1)
+![Team photo here](https://imgur.com/a/b1zFPqH)
 
 ## Problem Statement
 Produce a game which makes quantum computing accessible to the public and helps increase the public's understand of the field.
