@@ -57,4 +57,8 @@ Our game would broaden the number of resources available to the public for learn
 *What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.*
 
  * Getting the environment set up to integrate Qiskit with Python
- * 
+ * Adding online multiplayer so that users can invite their friends.
+ * Hosting a quantum game online.
+ * Using a quantum machine while in a fast paced game.
+
+To get around most of these issues, we could have our product be local multiplayer and single player. If IBM's quantum computer is too slow, we could use their simulator or explore another quantum cloud options.
