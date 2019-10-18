@@ -50,8 +50,11 @@ Our game would broaden the number of resources available to the public for learn
 *Explain how you plan to test/validate your product. Propose a term 1 and a term 2 validation idea. This can be different things depending on your project: user testing, or usage analytics, or performance characteristics. It can be done via surveys or in product analytics, or other performance measurements.*
 
 ### Term 1
+ * Since we plan to handle the basic game design and mechanics by the end of this term, we would get validation through user testing. We would seek out a certain amount of people who fit our average profile and seek reviews about the gameplay.
 
 ### Term 2
+* Since we plan to be hosting this game in the cloud, we would have access to usage statistics so this would be one of our metrics of success.
+* Additionally, we would post a link to our game online and measure our game by how well it is received there. 
 
 ## Implementation Challenges
 *What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.*
