@@ -4,28 +4,48 @@
 ![insert a team photo here](http://url/to/team/photo.jpg)
 
 ## Problem Statement
-*What is the problem you are aiming to solve? This is not the solution, that goes later.*
+Produce a game which makes quantum computing accessible to the public and helps increase the public's understand of the field.
 
 ## Stakeholders
-*Briefly summarize who are all the stakeholders? These could be users, partners, admins, founders, etc.*
+The primary stakeholders are ourselves. Additionally, our user personas included quantum researchers, technically focused students, the broader tech-interested public and flash gamers. Specifically, potential stakeholders would include Professor Palmer, our faculty partner, and Dr. James Wooten, a leader in the field of quantum gaming. 
 
 ## Proposed Solution
-*Briefly describe your proposed solution.  How does it work and what does it do?*
+We would like to host a quantum arcade game on a website. The public could play a novelty game that simultaneously demonstrates certain quantum behaviors. 
+
+The game runs on a quantum simulator but is playable through the browser. 
 
 ## Prior Work
-*Briefly recap any particularly relevant sources from your state of the art research.*
+ * Dr. JaMEs WoOtEN
 
 ## Impact
 *Explain how a solution to this problem meets a real-world need. Does it have a broad potential impact?*
 
+Our game would broaden the number of resources available to the public for learning about quantum mechanics as well as spark interest in the field. 
+
 ## Success Metrics
-*What are your ultimate success metrics? This could be changing one person's life for the better, or getting 1k downloads, or some performance threshold.* 
+* Our first success metric is that we have a working tetris game. 
+* The second success metric is that the game demonstrates some properties of quantum behavior. 
+* The third success metric is whether the game is available to the public and hosted on a web server.
+* The last success metric is whether we can bring awareness to the game's existence. Any awareness is a success.  
 
 ## Minimum Viable Product (MVP)
 *Briefly describe your MVP features. Don't get bogged down in details, this should be a very terse list. What is the critical thing your product needs to do to be special? Build this from your User Personas.*
+* The first feature we need is a web server set up with our website. Our site will have four views, a landing page, the game itself, a resources page and a how to play page. 
+* Next, we will have a working tetris game that works as follows:
+   * One to two player game. It will work like standard tetris, in that there will be falling pieces that players have to place on their board. The goal is to complete rows so that they disappear. The first player that has a piece touch the top of their board loses. 
+   * It will have a one player and two player mode. 
+* In order to demonstrate quantum behaviors and make the game competitive, we will add one (or more) of the following functions to the game (all special pieces are visually unique):
+   1. For Single Player: A certain ratio of pieces are 'quantum pieces'. These pieces exist in superposition and have a certain probability of existing or disappearing. 
+   1. For Single Player: Two pieces in the queue will be entangled. If part of an entangled piece disappears with a row, the corresponding part of the other will disappear also. 
+   1. For Two Players *: A ratio of your and your opponent pieces are entangled. These pieces (which are the same for each player) are dropped at the same time. When you or your opponent clear a part or all of the pieces, that same part disappears from your opponents board. 
+   1. For Two Players: By clearing rows in tetris, players can gain points. After gaining a certain number of points, a player can send a superposition piece to their opponent. A super position piece has a certain probability of existing or disappearing on the next turn. 
 
 ## Validation 
 *Explain how you plan to test/validate your product. Propose a term 1 and a term 2 validation idea. This can be different things depending on your project: user testing, or usage analytics, or performance characteristics. It can be done via surveys or in product analytics, or other performance measurements.*
+
+### Term 1
+
+### Term 2
 
 ## Implementation Challenges
 *What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.*
