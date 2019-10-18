@@ -15,7 +15,7 @@ We would like to host a quantum arcade game on a website. The public could play 
 The game runs on a quantum simulator but is playable through the browser. 
 
 ## Prior Work
- * Dr. JaMEs WoOtEN
+ * Dr. James Wooten has built several games that are available on his GitHub repos. There have also been several hackathons that have resulted in small quantum games. 
 
 ## Impact
 *Explain how a solution to this problem meets a real-world need. Does it have a broad potential impact?*
@@ -49,3 +49,6 @@ Our game would broaden the number of resources available to the public for learn
 
 ## Implementation Challenges
 *What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.*
+
+ * Getting the environment set up to integrate Qiskit with Python
+ * 
