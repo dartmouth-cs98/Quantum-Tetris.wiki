@@ -39,12 +39,12 @@ Our game would broaden the number of resources available to the public for learn
    1. For Single Player: Two pieces in the queue will be entangled. If part of an entangled piece disappears with a row, the corresponding part of the other will disappear also. 
    1. For Two Players *: A ratio of your and your opponent pieces are entangled. These pieces (which are the same for each player) are dropped at the same time. When you or your opponent clear a part or all of the pieces, that same part disappears from your opponents board. 
    1. For Two Players: Quantum Tetris Battle Mechanics:
-* Every X rows cleared, get a ‘Quantum Attack’
-* Press a key to enable if available
-* Generates an entangled ‘ghost piece’ on your opponent’s board, which moves in tandem as a mirror of your own current piece until it falls on their stack
-* The ‘ghost piece’ then sits on their stack and those blocks cannot be used as part of clearing completed rows.
-* The only way to get rid of the ghost piece is to ‘measure’ its quantum characteristics by dropping regular pieces directly on top of all the ghost piece’s upward facing surfaces.
-* The ghost piece then either disappears and the regular piece falls down, or suddenly becomes a regular piece as part of the player’s stack. This random behavior is dependent on the quantum superposition of the given piece.
+** Every X rows cleared, get a ‘Quantum Attack’
+** Press a key to enable if available
+** Generates an entangled ‘ghost piece’ on your opponent’s board, which moves in tandem as a mirror of your own current piece until it falls on their stack
+** The ‘ghost piece’ then sits on their stack and those blocks cannot be used as part of clearing completed rows.
+** The only way to get rid of the ghost piece is to ‘measure’ its quantum characteristics by dropping regular pieces directly on top of all the ghost piece’s upward facing surfaces.
+** The ghost piece then either disappears and the regular piece falls down, or suddenly becomes a regular piece as part of the player’s stack. This random behavior is dependent on the quantum superposition of the given piece.
 
 ## Validation 
 *Explain how you plan to test/validate your product. Propose a term 1 and a term 2 validation idea. This can be different things depending on your project: user testing, or usage analytics, or performance characteristics. It can be done via surveys or in product analytics, or other performance measurements.*
