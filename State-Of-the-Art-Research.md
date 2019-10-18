@@ -98,4 +98,8 @@ submitter: Rafael Brantley
 
 James Wootton is the most prominent advocate and pioneer for quantum computing.  He proudly announces in the article above that he has realized the first game on a quantum computer.  He summarizes it as an alternate version of rock-paper-scissors, and explains that it highlights the capabilities of each single qubit in a quantum processor.  Each of the four opponents, as a matter of fact, *is* a single qubit.
 
+### Tetris Reddit | Market, Method
+[Need Alternatives to Tetris Friends/Tetris Battle? Here you go!](https://www.reddit.com/r/Tetris/comments/bdrj74/need_alternatives_to_tetris_friendstetris_battle/)
+submitter: Henry Hilton
 
+Tetris reddit for game design ideas from hardcore multiplayer tetris fans.
