@@ -1,7 +1,7 @@
 ## Data Models
 ```
 Player: {
-	id: int,
+    id: int,
     username: String,
     hiScores: HashMap<Settings, int>
 }
