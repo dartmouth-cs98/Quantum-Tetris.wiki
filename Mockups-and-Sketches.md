@@ -1,1 +1,1 @@
-https://www.figma.com/file/ry3c6LBXIAP5A63igUO6YE/Quantum-Tetris-Colors
+https://www.figma.com/file/ry3c6LBXIAP5A63igUO6YE/Quantum-Tetris
