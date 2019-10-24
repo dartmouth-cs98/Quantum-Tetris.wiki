@@ -1,5 +1,7 @@
 # Option 1:  Game Maker Studio 2
 
+### Advantages
+
 ### Disadvantages
 
 * Free version is extremely limited
@@ -11,6 +13,9 @@
 * Designed to build 2D games
 * Online networked API
 * Fully free
+* __Perhaps the best option__
+
+### Disadvantages
 
 # Option 3:  Amazon Web Series
 
@@ -27,6 +32,10 @@
 ### Advantages
 
 * Geared entirely towards 2D games
+* __Probably the other contender for best option__
+
+### Disadvantages
+
 
 # Option 5:  Urho3D
 
