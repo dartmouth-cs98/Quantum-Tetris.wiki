@@ -1,9 +1,41 @@
-# Option 1:  
+# Option 1:  Game Maker Studio 2
 
-# Option 2:  
+### Disadvantages
 
-# Option 3:  
+* Free version is extremely limited
 
-# Option 4:  
+# Option 2:  Godot
 
-# Option 5:  
+### Advantages
+
+* Designed to build 2D games
+* Online networked API
+* Fully free
+
+# Option 3:  Amazon Web Series
+
+### Advantages
+
+* Completely free
+
+### Disadvantages
+
+* More geared towards 3D 
+
+# Option 4:  LibGDX
+
+### Advantages
+
+* Geared entirely towards 2D games
+
+# Option 5:  Urho3D
+
+### Advantages
+
+* Completely free
+* Designed for 2D 
+
+### Disadvantages
+
+* Still in relatively early development
+* Probably the most difficult to use in this list
