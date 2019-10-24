@@ -1,5 +1,5 @@
 # Option 1:  Game Maker Studio 2
-[![Website](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjogbn3nbXlAhXyc98KHTOaCnMQjRx6BAgBEAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGameMaker_Studio&psig=AOvVaw37am06oM1m4c-w0DHl9ogA&ust=1572018104930460)](https://www.yoyogames.com/get)
+![Website](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjogbn3nbXlAhXyc98KHTOaCnMQjRx6BAgBEAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGameMaker_Studio&psig=AOvVaw37am06oM1m4c-w0DHl9ogA&ust=1572018104930460)]
 
 ### Advantages
 
