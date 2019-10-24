@@ -74,6 +74,6 @@
 
 # Summary
 
-__Godot__ is without a doubt the best option for what we're trying to do here.  It has the built-in online networked multiplayer API, which will directly facilitate our implementation of its multiplayer functionality in the website.  It furthermore seems to be the best engine outright for building a game like Tetris simply given the tools it offers.  
+__Godot__ is most likely the best option for what we're trying to do here.  It has the built-in online networked multiplayer API, which will directly facilitate our implementation of its multiplayer functionality in the website.  It furthermore seems to be the best engine outright for building a game like Tetris simply given the tools it offers.  
 
 __LibGDX__ is a close second, but appears to be significantly harder to use.  Because it is a framework, rather than a game-engine, we would actually be tasked with _building our own game-engine_ using libGDX.  _On the other hand,_ this could potentially prove a very useful step in closely building in and harnessing the quantum computing.  __A game engine with built in quantum computing__ could even potentially be a worthwhile project in and of itself.
