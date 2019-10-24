@@ -1,6 +1,10 @@
 # Option 1:  Game Maker Studio 2
+[Website](https://www.yoyogames.com/get)
 
 ### Advantages
+
+* Entirely point-and-click
+* No programming required
 
 ### Disadvantages
 
