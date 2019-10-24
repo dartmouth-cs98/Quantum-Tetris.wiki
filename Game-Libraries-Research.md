@@ -19,9 +19,12 @@
 * Designed to build 2D games
 * Online networked multiplayer API
 * Fully free
+* Highly active community of users
 * __Perhaps the best option__
 
 ### Disadvantages
+
+* Learning curve?
 
 # Option 3:  Amazon Lumberyard
 
@@ -30,6 +33,7 @@
 ### Advantages
 
 * Completely free
+* Built in tools specifically for implementing multiplayer functionality
 
 ### Disadvantages
 
@@ -42,9 +46,14 @@
 ### Advantages
 
 * Geared entirely towards 2D games
+* Active community
+* Extremely widely cross-platform
+* Offers _native_ debugging
 * __Probably the other contender for best option__
 
 ### Disadvantages
+
+* Must be familiar with Java to use properly
 
 
 # Option 5:  Urho3D
@@ -55,8 +64,10 @@
 
 * Completely free
 * Designed for 2D 
+* Lightweight
 
 ### Disadvantages
 
 * Still in relatively early development
+* Facilitates coding in __strictly__ C++
 * Probably the most difficult to use in this list
