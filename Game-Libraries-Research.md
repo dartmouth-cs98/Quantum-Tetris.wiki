@@ -17,7 +17,7 @@
 ### Advantages
 
 * Designed to build 2D games
-* Online networked API
+* Online networked multiplayer API
 * Fully free
 * __Perhaps the best option__
 
