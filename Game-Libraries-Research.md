@@ -25,7 +25,7 @@
 
 # Option 3:  Amazon Lumberyard
 
-[![Website](https://upload.wikimedia.org/wikipedia/en/f/f2/Lumberyard_Logo.png)](https://aws.amazon.com/lumberyard/
+[![Website](https://upload.wikimedia.org/wikipedia/en/f/f2/Lumberyard_Logo.png)](https://aws.amazon.com/lumberyard/)
 
 ### Advantages
 
