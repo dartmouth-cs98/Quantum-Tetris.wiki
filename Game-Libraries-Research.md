@@ -12,6 +12,8 @@
 
 # Option 2:  Godot
 
+[![Website](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Godot_logo.svg/1200px-Godot_logo.svg.png)](https://godotengine.org/)
+
 ### Advantages
 
 * Designed to build 2D games
