@@ -3,6 +3,7 @@
 Superposition:
 * 1 Player
 * 2 Player
+
 Entanglement:
 * 1 Player
 * 2 Player
