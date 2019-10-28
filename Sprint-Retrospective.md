@@ -1,6 +1,6 @@
 * Sprint #_ Retrospective: 
     * members in attendance:
-        ![selfie proof of meeting](https://ibb.co/tQJMJNx)
+        ![selfie proof of meeting](https://i.ibb.co/0mGjGWF/IMG-20191027-225407.jpg)
         - [x] Oliver
         - [x] Rafael
         - [x] Trevor
