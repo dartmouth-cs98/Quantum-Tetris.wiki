@@ -6,7 +6,8 @@
         - [x] Trevor
         - [a] Henry (was sick)
     * what worked well
-        * Rafael chose a game framework to develop in and exported a sample that runs in the browser.
+        * Rafael chose a game framework to develop in and exported a sample that runs in the browser. We were able to close the "Hello World in Game Engine of Choice", however, the original issue (getting the game to run in the browser) is still open.
+          * Rafael will need to become familiar with flask to add the game to the correct spot in the html.
         * Trevor made significant progress on back-end wiring including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
         * Henry finished website design.
     * what didn't work
