@@ -11,7 +11,7 @@
         * Trevor made significant progress on back-end wiring including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
         * Henry finished website design.
     * what didn't work
-        * Oliver struggled to connect frontend launch page and backend server. Several significant react errors. However, the problems were solved. 
+        * Oliver struggled to connect frontend launch page and backend server. Several significant react errors. However, most of the problems were solved. This issue may be taken by Trevor since he is more familiar with react. 
 
     * self assessment on progress
         * where are you in relation to progress towards product and milestones? 
@@ -23,3 +23,4 @@
           * week 10: Additional content (how to play, resources) created. Game runs in browser with at least one quantum mechanic. 
     * briefly summarize any other topics/discussions
         * We will need to start moving quickly to building out the game itself. Most of the work done so far has prepared the environment for hosting the game. 
+        * While we came up with a create idea to demonstrate superposition, we still need to fully design the game mechanic for entanglement. 
