@@ -3,8 +3,8 @@
         ![selfie proof of meeting]()
         - [x] Oliver
         - [x] Rafael
-        - [x] Trevor 
-        - [] Henry (was sick)
+        - [x] Trevor
+        - [a] Henry (was sick)
     * what worked well
         * Rafael chose a game framework to develop in and exported a sample that runs in the browser.
         * Trevor made significant progress on back-end wiring. Including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
