@@ -1,16 +1,16 @@
 * Sprint #_ Retrospective: 
     * members in attendance:
-        ![selfie proof of meeting]()
+        ![selfie proof of meeting](https://photos.app.goo.gl/WLFuaRMvX5V2RWAZA)
         - [x] Oliver
         - [x] Rafael
         - [x] Trevor
         - [a] Henry (was sick)
     * what worked well
         * Rafael chose a game framework to develop in and exported a sample that runs in the browser.
-        * Trevor made significant progress on back-end wiring. Including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
+        * Trevor made significant progress on back-end wiring including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
         * Henry finish website design.
-    * what didn't
-        * Oliver struggled to connect frontend launch page and backend server. Several significant react errors.
+    * what didn't work
+        * Oliver struggled to connect frontend launch page and backend server. Several significant react errors. However, the problems were solved. 
 
     * self assessment on progress
         * where are you in relation to progress towards product and milestones? 
