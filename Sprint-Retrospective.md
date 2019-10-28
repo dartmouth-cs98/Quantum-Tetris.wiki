@@ -8,7 +8,7 @@
     * what worked well
         * Rafael chose a game framework to develop in and exported a sample that runs in the browser.
         * Trevor made significant progress on back-end wiring including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
-        * Henry finish website design.
+        * Henry finished website design.
     * what didn't work
         * Oliver struggled to connect frontend launch page and backend server. Several significant react errors. However, the problems were solved. 
 
@@ -21,3 +21,4 @@
           * week 9: Fully developed website graphics. Buildout quantum function graphics and gameplay for Tetris game 
           * week 10: Additional content (how to play, resources) created. Game runs in browser with at least one quantum mechanic. 
     * briefly summarize any other topics/discussions
+        * We will need to start moving quickly to building out the game itself. Most of the work done so far has prepared the environment for hosting the game. 
