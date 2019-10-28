@@ -1,19 +1,23 @@
 * Sprint #_ Retrospective: 
     * members in attendance:
         ![selfie proof of meeting]()
-        - [x] Jasmine
-        - [ ] Alladin
+        - [x] Oliver
+        - [x] Rafael
+        - [x] Trevor 
+        - [-] Henry (was sick)
     * what worked well
-        * we made progress
-        * etc
+        * Rafael chose a game framework to develop in and exported a sample that runs in the browser.
+        * Trevor made significant progress on back-end wiring. Including getting Qiskit integrated into the server, created a database and setup basic functionality on the flask server (models and controllers for player data).
+        * Henry finish website design.
     * what didn't
-        * we didn't make much progress
-        * etc
+        * Oliver struggled to connect frontend launch page and backend server. Several significant react errors.
+
     * self assessment on progress
         * where are you in relation to progress towards product and milestones? 
-          * give an estimate of how far towards your goals you are, do you think you're on track? 
+          * We are in the beginning stages of having a minimal product. We are close to have our equivalent of a "Hello World" website and server. We are in the process of creating and designing the game itself. 
         * lay out *each* of the following weeks till end of term with brief goals for each
-          * current week: goals
-          * week #: goals
-          * week #: goals, etc
+          * current week: Build basic Tetris game. Finish building out server functionality. Finish designing game and elaborating on game concepts. 
+          * week 8: Build out basic quantum gameplay functions. Basic web graphics incorporated.
+          * week 9: Fully developed website graphics. Buildout quantum function graphics and gameplay for Tetris game 
+          * week 10: Additional content (how to play, resources) created. Game runs in browser with at least one quantum mechanic. 
     * briefly summarize any other topics/discussions
