@@ -35,5 +35,6 @@
             * Rafael: Gain comprehensive understanding of the game itself.
             * Rafael: Understand the work that Oliver has done on the code up to this point.
             * Rafael: Help implement game functions.
+            * All: Come up with stretch goals for winter break (graphics, quantum functionality, game functionality).
 
           * Final week: goals
