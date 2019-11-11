@@ -13,7 +13,8 @@
            * Found and incorporated several graphics elements into the game.  
            * Commented and refactored significant parts of the code and spent time on tutorials for implementing specific functions in the game. 
         * Trevor: 
-        * Rafael:
+        * Rafael: Rafael was finally able to serve the game through the React server.
+
     * What didn't
         * Henry:
         * Oliver: Oliver is trying to work on basic game functionality and placeholder graphics. He will not be able to focus on this and advanced graphics this week without help creating a definite design and finding game resources. Part of his time this week was spent finding resources, when it would be better if he could focus on basic functionality first. Additionally, he had trouble positioning several pieces of the game so that is looked consistent visually. These are bugs he will be working on this week. In order to implement a next panel several parts of the code running the game will be reworked. 
