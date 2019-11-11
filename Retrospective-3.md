@@ -14,12 +14,15 @@
            * Commented and refactored significant parts of the code and spent time on tutorials for implementing specific functions in the game. 
         * Trevor: 
         * Rafael: Rafael was finally able to serve the game through the React server.
-
+          * It must be served off a backend server
+          * This server must be proxied to by webpack
     * What didn't
         * Henry:
         * Oliver: Oliver is trying to work on basic game functionality and placeholder graphics. He will not be able to focus on this and advanced graphics this week without help creating a definite design and finding game resources. Part of his time this week was spent finding resources, when it would be better if he could focus on basic functionality first. Additionally, he had trouble positioning several pieces of the game so that is looked consistent visually. These are bugs he will be working on this week. In order to implement a next panel several parts of the code running the game will be reworked. 
         * Trevor: 
-        * Rafael: 
+        * Rafael: React is unable to serve the dependent files of the game
+           * They must be fetched from the server by HTTP GET requests
+           * This means a backend that accepts HTTP requests must be serving the dependent files
     * Self assessment on progress
         * where are you in relation to progress towards finalfinal product? 
           * give an estimate of how far towards your goals you are, do you think you're on track? 
@@ -28,6 +31,9 @@
             * Oliver: Understand how the game works with tiles (that make up the pieces), comment and refactor that section.
             * Oliver: Finish basic game functionality
             * Oliver: Finish adding placeholder graphics
-            * Oliver: Get a python extension to allow the game to connect to our server OR use the game's in-house networking capabilities.
+            * Oliver: Use the game's in-house networking capabilities to connect to our server.
+            * Rafael: Gain comprehensive understanding of the game itself.
+            * Rafael: Understand the work that Oliver has done on the code up to this point.
+            * Rafael: Help implement game functions.
 
           * Final week: goals
