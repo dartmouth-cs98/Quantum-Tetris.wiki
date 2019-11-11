@@ -6,7 +6,9 @@
         - [x] Oliver
         - [x] Rafael 
     * What worked well
-        * Henry: 
+        * Henry: Henry worked on website design and finished the landing page sections and functionality.
+           * Implemented Bootstrap components for header, landing area, how to play, call to action
+           * Created background video for landing page with animated tetris blocks
         * Oliver: Oliver worked on the game functionality and implemented basic graphics. Specifically, he 
            * resized the main window, resized and repositioned other scenes within the game.
            * created and implemented new scenes for the title and the score bar. Created but did not finish a scene for the next panel (a panel showing the next pieces to fall) and pause button. 
@@ -20,7 +22,7 @@
           * It must be served off a backend server
           * This server must be proxied to by webpack
     * What didn't
-        * Henry:
+        * Henry: Issues getting the HTML and javascript components to work when wrapping with React.
         * Oliver: Oliver is trying to work on basic game functionality and placeholder graphics. He will not be able to focus on this and advanced graphics this week without help creating a definite design and finding game resources. Part of his time this week was spent finding resources, when it would be better if he could focus on basic functionality first. Additionally, he had trouble positioning several pieces of the game so that is looked consistent visually. These are bugs he will be working on this week. In order to implement a next panel several parts of the code running the game will be reworked. 
         * Trevor: 
            * Nothing didn't really work for Trevor
