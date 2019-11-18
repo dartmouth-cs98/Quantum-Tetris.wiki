@@ -9,13 +9,14 @@
         * Oliver: Made a lot of progress on working with the GUI. Also finished refactoring and commenting all of the relevant code. Added many functions for superposition, changing speed and updating panels within the GUI. Also began working with the game theme within godot.  
         * Trevor: I had a stellar week. After struggling with some hard vector math for ~4 hours, I found out how to put a qubit in custom superposition and implemented an endpoint to do so. Additionally, I changed our backing database to a PostgreSQL database instead of a SQLite. I also implemented an entanglement endpoint on the backend. Lastly, I wrote up documentation for my entire backed
         * Henry: Henry: Henry worked on building out features for the landing page so that it is ready for MVP at Technigala
-  - custom embed of a Youtube video on quantum
-  - created Developers panel section
-  - fixed CSS buttons
-  - improved design
-  - connected all external links
-  - connected the game view with Rafa
-  - worked in photoshop and after effects to create design assets
+            - custom embed of a Youtube video on quantum
+            - created Developers panel section
+            - fixed CSS buttons
+            - improved design
+            - connected all external links
+            - connected the game view with Rafa
+            - worked in photoshop and after effects to create design assets
+
         * Rafael:
 
     * what didn't
