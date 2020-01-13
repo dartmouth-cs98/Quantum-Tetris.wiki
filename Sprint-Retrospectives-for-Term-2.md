@@ -6,7 +6,7 @@
         - [x] Oliver
         - [x] Rafa
         - [x] Henry
-        - 
+        
    * what worked well
         * Settling back into our project
         * Reviewing code base
