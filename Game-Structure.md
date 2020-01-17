@@ -6,7 +6,8 @@
 
 
 ### Game Board
-* Matrix (MeshInstance)(Children: Gridmap, Position3D, DropTrail): This is the game board. It contains a GridMap . Position3D contains information about its position in the 3D environment. 
+* Matrix (MeshInstance)(Children: Gridmap, Position3D, DropTrail): This is the game board. It contains a GridMap. 
+   * Position3D: origin of falling pieces. 
 * Hold (MeshInstance): A 
 
 
