@@ -4,7 +4,7 @@
         - [x] Trevor
         - [x] Oliver
         - [x] Henry
-        - [ ] Rafael
+        - [x] Rafael
     * what worked well
         * Oliver and Rafa have implemented the code for superposition. There are still several major bugs to fix, and many smaller features based on superposition that need to be implemented. 
         * Henry has become much more familiar with graphics in GoDot. Henry also drew up a game plan for how to implement the quantum visualizer. 
