@@ -1,11 +1,10 @@
 * Retrospective on Sprint #3: 
     * members in attendance:
-        ![selfie proof of meeting](https://i.ibb.co/30CGGR1/IMG-20200126-221326.jpg)
+        ![selfie proof of meeting](https://imgur.com/a/az0ziQL)
         - [x] Trevor
         - [] Oliver (sick)
         - [x] Henry
         - [x] Rafael
-![](https://imgur.com/a/az0ziQL)
     * what worked well
         * Oliver and Rafa finished the superposition game functionality, as well as scoring and notification for superposition. Additionally, they made small Gui changes including 3D text.
         * Henry wrote a first draft of the tutorial and began storyboarding the user flow.
