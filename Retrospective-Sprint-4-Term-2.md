@@ -2,7 +2,7 @@
     * members in attendance:
         ![selfie proof of meeting](https://imgur.com/a/az0ziQL)
         - [x] Trevor
-        - [] Oliver (sick)
+        - [ ] Oliver (sick)
         - [x] Henry
         - [x] Rafael
     * what worked well
