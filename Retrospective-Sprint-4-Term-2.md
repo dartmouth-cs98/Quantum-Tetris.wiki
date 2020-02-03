@@ -1,6 +1,6 @@
 * Retrospective on Sprint #3: 
     * members in attendance:
-        ![selfie proof of meeting](https://ibb.co/kQMGPJK.jpg)
+        ![selfie proof of meeting](https://i.ibb.co/YpbNVX2/sprint-4.jpg)
         - [x] Trevor
         - [ ] Oliver (sick)
         - [x] Henry
