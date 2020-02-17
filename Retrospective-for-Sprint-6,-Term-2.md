@@ -1,6 +1,6 @@
 * Retrospective on Sprint #5: 
     * members in attendance:
-        ![selfie proof of meeting](https://i.ibb.co/sR3dy2Y/IMG-20200209-220405.jpg)
+        ![selfie proof of meeting](https://i.ibb.co/5KkhYqX/IMG-20200216-222804.jpg)
         - [x] Trevor
         - [x] Oliver 
         - [x] Henry
