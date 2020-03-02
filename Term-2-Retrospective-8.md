@@ -1,6 +1,6 @@
 * Retrospective on Sprint #8: 
     * members in attendance:
-        ![selfie proof of meeting](https://i.ibb.co/qdN9kqD/418fce67d8024b1593eecc9aede01aab.jpg)
+        ![selfie proof of meeting](https://i.ibb.co/g7rVJgX/IMG-3543.png)
         - [x] Oliver
         - [x] Trevor
         - [x] Rafael
