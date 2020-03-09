@@ -15,6 +15,7 @@ Since we have had issues deploying our game to the web, we have not given people
 There are several small changes we can make to the game:
 * Changing the screen size distorts our 2D graphics. We would make our 2D graphics resizable so users can use whatever screen size they want
 * Continue to iterate on and improve graphics across the game. 
+* Change the text of the tutorial to make it easier to follow. 
 
 
 There are also several large
