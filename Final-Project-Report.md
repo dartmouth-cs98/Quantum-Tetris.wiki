@@ -10,7 +10,9 @@ We have implemented Google Analytics on our website and found 20+ subreddits to 
 After 2 days of being released to the public, Quantum Tetris
 ![](https://i.ibb.co/nfPYXYJ/Screen-Shot-2020-03-11-at-1-02-18-PM.png)
 * Has had been seen over 1,000+ people in 68 different countries around the world
-
+* Trended in the r/compsci, r/Tetris, r/madewithgodot, r/flask, r/CSEducation subreddits and was upvoted nearly 500 times and even won an reddit award!
+* Has had over 350 downloads and has had an average playtime of ~7 minutes.
+* Was even streamed on Twitch!
 
 
 ## Potential Next Steps
