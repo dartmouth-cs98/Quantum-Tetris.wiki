@@ -7,11 +7,19 @@ The game is fully up and available for download in the browser! Among many chang
 
 We have implemented Google Analytics on our website and found 20+ subreddits to post our game in.  Instead of reaching out to tech bloggers, we decided to create our own Medium post which we all wrote. 
 
-After 2 days of being released to the public, Quantum Tetris
+After less than 2 days of being released to the public, Quantum Tetris
 ![](https://i.ibb.co/nfPYXYJ/Screen-Shot-2020-03-11-at-1-02-18-PM.png)
 * Has had been seen over 1,000+ people in 68 different countries around the world
-* Trended in the r/compsci, r/Tetris, r/madewithgodot, r/flask, r/CSEducation subreddits and was upvoted nearly 500 times and even won an reddit award!
+![](https://i.ibb.co/N23Bpzv/ComsciR.png)
+![](https://i.ibb.co/pJNffDK/TetrisR.png)
+* Trended in the r/compsci, r/Tetris, r/madewithgodot, r/flask, r/CSEducation subreddits
+![](https://i.ibb.co/YdX33Dr/Screen-Shot-2020-03-09-at-10-13-15-PM.png)
+![](https://i.ibb.co/jRJqT3r/Screen-Shot-2020-03-11-at-12-30-30-PM.png)
+![](https://i.ibb.co/t4RfZgm/Screen-Shot-2020-03-10-at-10-40-41-PM.png)
+* Received nearly 500 upvotes, numerous compliments and even one reddit award!
+![](https://i.ibb.co/qkjBBx9/Screen-Shot-2020-03-11-at-1-21-32-PM.png)
 * Has had over 350 downloads and has had an average playtime of ~7 minutes.
+![](https://i.ibb.co/cJMMSwn/Screen-Shot-2020-03-11-at-1-19-21-PM.png)
 * Was even streamed on Twitch!
 
 
