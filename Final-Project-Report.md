@@ -7,7 +7,9 @@ The game is fully up and available for download in the browser! Among many chang
 
 We have implemented Google Analytics on our website and found 20+ subreddits to post our game in.  Instead of reaching out to tech bloggers, we decided to create our own Medium post which we all wrote. 
 
-*INSERT GOOGLE ANALYTICS*
+After 2 days of being released to the public, Quantum Tetris
+![](https://imgur.com/a/vpzc4Xh.jpg)
+* Has had been seen over 1,000+ people in 68 different countries around the world
 
 
 
